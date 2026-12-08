@@ -1,12 +1,7 @@
 # Notes
 
-## Overview
+Last updated: 2026-12-08T14:00:00.966Z
 
-Work in progress.
+## Progress
 
-## TODO
-
-- [ ] Define requirements
-- [ ] Implement core functionality
-- [ ] Add tests
-- [ ] Write documentation
+- add integration tests for API endpoints
