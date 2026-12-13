@@ -1,7 +1,7 @@
 # Notes
 
-Last updated: 2026-12-11T14:00:01.839Z
+Last updated: 2026-12-13T14:00:00.872Z
 
 ## Progress
 
-- add end-to-end test suite
+- use dependency injection pattern
