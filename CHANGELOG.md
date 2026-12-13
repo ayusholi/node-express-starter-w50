@@ -2,5 +2,5 @@
 
 ## [Unreleased]
 
-- improve code examples in docs
-- Updated: 2026-12-11T14:00:01.839Z
+- optimize database query performance
+- Updated: 2026-12-13T14:00:00.872Z
